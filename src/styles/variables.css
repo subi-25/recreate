@@ -1,0 +1,31 @@
+:root {
+  /* Colors */
+  --color-primary: #4A90A4;
+  --color-primary-dark: #3A7080;
+  --color-secondary: #D19F4F;
+  --color-secondary-dark: #B0853F;
+  --color-text-dark: #333333;
+  --color-text-light: #666666;
+  --color-background-light: #F9F9F9;
+  --color-white: #FFFFFF;
+
+  /* Typography */
+  --font-serif: "Playfair Display", "Merriweather", serif;
+  --font-sans: "Montserrat", "Open Sans", sans-serif;
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 8rem;
+
+  /* Layout */
+  --container-width: 1200px;
+  --header-height: 80px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+}

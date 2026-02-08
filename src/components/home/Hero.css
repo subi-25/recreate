@@ -1,0 +1,136 @@
+.hero {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 60vh;
+}
+
+/* Image Side */
+.hero-image {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+
+.hero-img-content {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-dots {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+}
+
+.dot {
+    width: 40px;
+    height: 3px;
+    background: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+}
+
+.dot.active {
+    background: white;
+}
+
+/* Content Side */
+.hero-content {
+    background-color: #f7f3ef;
+    /* Off-white/beige tone */
+    padding: var(--spacing-lg) var(--spacing-md);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: 400;
+    /* Lighter weight serif */
+    color: #333;
+    margin-bottom: var(--spacing-sm);
+    line-height: 1.1;
+}
+
+.hero-content h1 .highlight {
+    font-weight: 700;
+}
+
+.hero-subtitle {
+    font-family: var(--font-sans);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--color-text-light);
+    margin-bottom: var(--spacing-md);
+    font-size: 0.9rem;
+}
+
+/* Background Shape (Decorative) */
+.hero-shape {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 0 H100 V100 H0 Z' fill='none' stroke='%23e0e0e0' stroke-width='0.5' /%3E%3C/svg%3E");
+    opacity: 0.3;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Banner */
+.hero-banner {
+    background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
+    color: white;
+    text-align: center;
+    padding: var(--spacing-lg) 0;
+}
+
+.hero-banner h2 {
+    color: white;
+    font-size: 2.2rem;
+    margin-bottom: var(--spacing-xs);
+}
+
+.hero-banner p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* Responsive */
+@media (min-width: 992px) {
+    .hero-container {
+        flex-direction: row;
+    }
+
+    .hero-image {
+        width: 60%;
+        height: auto;
+        min-height: 500px;
+    }
+
+    .hero-content {
+        width: 40%;
+        align-items: flex-start;
+        text-align: left;
+        padding-left: var(--spacing-lg);
+    }
+
+    .hero-dots {
+        left: 20%;
+        /* Adjust for layout */
+    }
+}

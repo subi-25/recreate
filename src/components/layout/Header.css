@@ -1,0 +1,213 @@
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: white;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.3s ease;
+}
+
+.header.scrolled {
+    box-shadow: var(--shadow-md);
+}
+
+/* Top Bar */
+.top-bar {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 8px 0;
+    font-size: 0.9rem;
+}
+
+.top-bar-content {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.contact-link,
+.book-btn-sm {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: white;
+    font-weight: 500;
+}
+
+.book-btn-sm {
+    background: var(--color-secondary);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    transition: background 0.2s;
+}
+
+.book-btn-sm:hover {
+    background: var(--color-secondary-dark);
+}
+
+/* Main Nav */
+.main-nav {
+    padding: var(--spacing-sm) 0;
+    background: white;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 40px;
+    height: 40px;
+    color: var(--color-secondary);
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-name {
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    line-height: 1;
+}
+
+.brand-tagline {
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--color-secondary);
+}
+
+/* Desktop Nav */
+.desktop-nav {
+    display: none;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.nav-links {
+    display: flex;
+    gap: var(--spacing-md);
+}
+
+.nav-links a {
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: var(--color-text-dark);
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+.nav-links a:hover {
+    color: var(--color-primary);
+}
+
+.btn-primary {
+    background: var(--color-primary);
+    color: white;
+    padding: 10px 24px;
+    border-radius: 4px;
+    /* Slightly rounded, not full pill */
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 0.9rem;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.btn-primary:hover {
+    background: var(--color-primary-dark);
+    color: white;
+    /* Ensure text stays white */
+}
+
+/* Mobile Toggle */
+.mobile-toggle {
+    display: block;
+    background: none;
+    color: var(--color-primary);
+}
+
+/* Mobile Nav Drawer */
+.mobile-nav {
+    position: fixed;
+    top: 0;
+    right: -280px;
+    width: 280px;
+    height: 100vh;
+    background: white;
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+    padding: 80px 20px;
+    transition: right 0.3s ease-in-out;
+    z-index: 999;
+}
+
+.mobile-nav.open {
+    right: 0;
+}
+
+.mobile-links {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.mobile-links a {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--color-text-dark);
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 10px;
+    display: block;
+}
+
+.mobile-btn {
+    text-align: center;
+    margin-top: var(--spacing-md);
+    color: white !important;
+    border: none;
+}
+
+/* Overlay */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 998;
+}
+
+/* Responsive */
+@media (min-width: 992px) {
+    .desktop-nav {
+        display: flex;
+    }
+
+    .mobile-toggle {
+        display: none;
+    }
+
+    .top-bar-content {
+        justify-content: space-between;
+        /* Spread out if we add address later */
+    }
+}
